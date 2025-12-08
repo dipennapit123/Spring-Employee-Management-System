@@ -14,16 +14,16 @@
 
 </head>
 <body>
-
+<div th:replace="Header :: navbar"></div>
 	<hr>
 
 	<div class="container">
 		<div class="card">
 			<div class="card-header bg-primary text-white text-center">
-				<h5>Department Details</h5>
+				<h5>Department Edit</h5>
 			</div>
 			<div class="card-body">
-				<form action="/department" method="post" th:object="${dModel}">
+				<form th:action="@{/dept/update}" method="post" th:object="${dModel}">
 
 					<div class='row p-2'>
 						<div class="col-4 ">Department Name</div>

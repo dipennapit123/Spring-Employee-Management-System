@@ -3,14 +3,14 @@
 
 <head>
 	<meta charset="ISO-8859-1">
-	<title>employee</title>
+	<title>Employee</title>
 </head>
 
 <body>
 
 	<th:bock th:insert="Header.html"></th:bock>
 
-	<div class="container-fluid">
+	<div class="container">
 
 		<div class="card">
 
@@ -91,13 +91,14 @@
 					</div>
 
 
-					<div class="row p-2">
+ 					<div class="row p-2">
 						<div class="col-4"> Department </div>
 						<div class="col-6">
 							 
-							<select name="departments" class="form-control">
+							<select name="department" class="form-control">
+							<option value="">Select</option>
 								
-								<option th:each="d:List" th:value="${d.deptId}">[[${d.deptName}]]</option>
+								<option th:each="d:${dList}" th:value="${d.deptId}">[[${d.deptName}]]</option>
 								
 							</select>
 							

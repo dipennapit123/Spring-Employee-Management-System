@@ -12,8 +12,8 @@ public interface EmployeeService {
 
 	void updateEmp(Employee emp);
 
-	Employee getEmp(int id);
+	Employee getEmpById(int id);
 
-	List<Employee> getDeptList();
+	List<Employee> getAllEmp();
 
 }

@@ -31,9 +31,9 @@ public class Employee {
 	private String gender;
 	private String phone;
 	private String email;
-	private int salary;
 	@DateTimeFormat(iso = ISO.DATE)
 	private LocalDate dob;
+	private int salary;
 	private String companay;
 	private String post;
 	@DateTimeFormat(iso = ISO.DATE)
